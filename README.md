@@ -1,35 +1,21 @@
 <div align="center">
 
-<img src="./assets/topo.svg" alt="DiazZ, desenvolvedor web na Prisma Dev, Caxias, Maranhão" width="840">
+<img src="./retrato.svg" alt="DiazZ, desenvolvedor web na Prisma Dev, Caxias, Maranhão. Linguagens: HTML, CSS, JavaScript, TypeScript, PHP, C#, C, Python e SQL. Frameworks: React, Next.js, Node.js e Express. Ferramentas: PostgreSQL, MySQL, Supabase, Firebase, Prisma, Docker e Git. Projetos: Prisma Dev, Cobrança do dia, Contratos em atraso e Prospecção MEI." width="840">
 
-</div>
+<br>
 
-Crio sites e sistemas para negócios locais, com foco em gestão e cobrança. Estudo Análise e Desenvolvimento de Sistemas na UniFacema.
+<img src="./editor.svg" alt="DiazZ, desenvolvedor web na Prisma Dev, Caxias, Maranhão. Linguagens: HTML, CSS, JavaScript, TypeScript, PHP, C#, C, Python e SQL. Frameworks: React, Next.js, Node.js e Express. Ferramentas: PostgreSQL, MySQL, Supabase, Firebase, Prisma, Docker e Git. Projetos: Prisma Dev, Cobrança do dia, Contratos em atraso e Prospecção MEI." width="840">
 
-<div align="center">
+<br>
 
-<img src="./assets/tecnologias.svg" alt="Linguagens: HTML, CSS, JavaScript, TypeScript, PHP, C#, C, Python, SQL. Frameworks: React, Next.js, Node.js, Express. Ferramentas: PostgreSQL, MySQL, Supabase, Firebase, Prisma, Docker, Git." width="840">
+<img src="./painel.svg" alt="DiazZ, desenvolvedor web na Prisma Dev, Caxias, Maranhão. Linguagens: HTML, CSS, JavaScript, TypeScript, PHP, C#, C, Python e SQL. Frameworks: React, Next.js, Node.js e Express. Ferramentas: PostgreSQL, MySQL, Supabase, Firebase, Prisma, Docker e Git. Projetos: Prisma Dev, Cobrança do dia, Contratos em atraso e Prospecção MEI." width="840">
 
-</div>
+<br>
 
-### Projetos
+<img src="./ficha.svg" alt="DiazZ, desenvolvedor web na Prisma Dev, Caxias, Maranhão. Linguagens: HTML, CSS, JavaScript, TypeScript, PHP, C#, C, Python e SQL. Frameworks: React, Next.js, Node.js e Express. Ferramentas: PostgreSQL, MySQL, Supabase, Firebase, Prisma, Docker e Git. Projetos: Prisma Dev, Cobrança do dia, Contratos em atraso e Prospecção MEI." width="840">
 
-<div align="center">
+<br>
 
-<a href="https://github.com/DiazzOs/prisma-dev"><img src="./assets/projeto-prisma-dev.svg" alt="Prisma Dev: Site da nossa equipe de criação de sites e sistemas" width="400"></a>
-<a href="https://github.com/DiazzOs/cobranca-app"><img src="./assets/projeto-cobranca-app.svg" alt="Cobrança do dia: Organiza a planilha diária de cobrança, até sem internet" width="400"></a>
-<a href="https://github.com/DiazzOs/cobranca-atrasados"><img src="./assets/projeto-cobranca-atrasados.svg" alt="Contratos em atraso: Lista de cobrança que grava o endereço na planilha" width="400"></a>
-<img src="./assets/projeto-prospeccao-mei.svg" alt="Prospecção MEI: Encontra MEIs ativos por cidade com dados abertos da Receita" width="400">
-
-</div>
-
-### Contato
-
-Quer um site ou sistema para o seu negócio? Fale com a Prisma Dev.
-
-<div align="center">
-
-<a href="https://wa.me/5599984676987"><img src="./assets/whatsapp.svg" alt="WhatsApp: (99) 98467-6987" width="400"></a>
-<a href="https://instagram.com/prisma.devs"><img src="./assets/instagram.svg" alt="Instagram: @prisma.devs" width="400"></a>
+[Prisma Dev](https://github.com/DiazzOs/prisma-dev) · [Cobrança do dia](https://github.com/DiazzOs/cobranca-app) · [Contratos em atraso](https://github.com/DiazzOs/cobranca-atrasados) · [WhatsApp](https://wa.me/5599984676987) · [Instagram](https://instagram.com/prisma.devs)
 
 </div>
